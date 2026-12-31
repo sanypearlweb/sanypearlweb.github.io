@@ -1,0 +1,9 @@
+{
+  "name": "sanypearl-tile-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sanypearl tile shop storefront",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
